@@ -1,12 +1,9 @@
 # 一小时动画制作
 ![截图](https://github.com/LiXizhi/HourOfCode/raw/master/preview.jpg)
 
-## 软件安装
-* 下载并安装[Paracraft](http://www.paracraft.cn)
-* 下载教学世界[zip文件](https://github.com/LiXizhi/HourOfCode/archive/master.zip)或点[这里](http://lixizhi.github.io/ParaCraft/loadworld?world=https://github.com/LiXizhi/HourOfCode/archive/master.zip)直接打开
-* 运行`Paracraft`，将下载的`zip文件`拖动到Paracraft窗口中可打开教学世界
+> [点击打开世界](http://lixizhi.github.io/ParaCraft/loadworld?world=https://github.com/LiXizhi/HourOfCode/archive/master.zip)
 
-## 教程
+## 教程概要
 欢迎来到《一小时动画制作 with Paracraft》. 用Paracraft制作一个动画或电影需要如下步骤：
 
 * 为你的故事制作场景和人物
