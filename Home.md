@@ -3,7 +3,7 @@
 
 ## 软件安装
 * 下载并安装[Paracraft](http://www.paracraft.cn)
-* 下载教学世界[zip文件](https://github.com/LiXizhi/HourOfCode/archive/master.zip)或点[这里](http://lixizhi.github.io/ParaCraft/loadworld.html?world=https://github.com/LiXizhi/HourOfCode/archive/master.zip)直接打开
+* 下载教学世界[zip文件](https://github.com/LiXizhi/HourOfCode/archive/master.zip)或点[这里](http://lixizhi.github.io/ParaCraft/loadworld?world=https://github.com/LiXizhi/HourOfCode/archive/master.zip)直接打开
 * 运行`Paracraft`，将下载的`zip文件`拖动到Paracraft窗口中可打开教学世界
 
 ## 教程
